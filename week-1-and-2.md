@@ -1,4 +1,4 @@
-week 1: learned how to add a sprite and add a rig and collisiont box to it and a script that allows it to jump using space or any key i want.
+week 1: learned how to add a sprite and add a rig and collision box to it and a script that allows it to jump using space or any key i want.
 
 week 1/2: learned how to make a sprite move across the screen but it didnt want to spawn multiple time
 
